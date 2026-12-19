@@ -1,0 +1,40 @@
+<svg width="1440" height="701" viewBox="0 0 1440 701" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_39_32)">
+<rect width="1442" height="701" fill="#A8C5A0"/>
+<ellipse cx="1417" cy="137" rx="92" ry="85" fill="#FE72A0" fill-opacity="0.36"/>
+<mask id="stroke0_39_32" fill="white">
+<path d="M1509 137C1509 183.944 1467.81 222 1417 222C1366.19 222 1325 183.944 1325 137C1325 90.0558 1366.19 52 1417 52C1467.81 52 1509 90.0558 1509 137Z"/>
+</mask>
+<ellipse cx="1417" cy="137" rx="92" ry="85" stroke-width="2" stroke="white" mask="url(#stroke0_39_32)"/>
+<ellipse cx="790" cy="378" rx="92" ry="85" fill="#FE72A0" fill-opacity="0.36"/>
+<mask id="stroke1_39_32" fill="white">
+<path d="M882 378C882 424.944 840.81 463 790 463C739.19 463 698 424.944 698 378C698 331.056 739.19 293 790 293C840.81 293 882 331.056 882 378Z"/>
+</mask>
+<ellipse cx="790" cy="378" rx="92" ry="85" stroke-width="2" stroke="white" mask="url(#stroke1_39_32)"/>
+<ellipse cx="506" cy="679" rx="92" ry="85" fill="#FE72A0" fill-opacity="0.36"/>
+<mask id="stroke2_39_32" fill="white">
+<path d="M598 679C598 725.944 556.81 764 506 764C455.19 764 414 725.944 414 679C414 632.056 455.19 594 506 594C556.81 594 598 632.056 598 679Z"/>
+</mask>
+<ellipse cx="506" cy="679" rx="92" ry="85" stroke-width="2" stroke="white" mask="url(#stroke2_39_32)"/>
+<ellipse cx="145" cy="293" rx="92" ry="85" fill="#FE72A0" fill-opacity="0.36"/>
+<mask id="stroke3_39_32" fill="white">
+<path d="M237 293C237 339.944 195.81 378 145 378C94.1898 378 53 339.944 53 293C53 246.056 94.1898 208 145 208C195.81 208 237 246.056 237 293Z"/>
+</mask>
+<ellipse cx="145" cy="293" rx="92" ry="85" stroke-width="2" stroke="white" mask="url(#stroke3_39_32)"/>
+<ellipse cx="560" cy="31" rx="92" ry="85" fill="#FE72A0" fill-opacity="0.36"/>
+<mask id="stroke4_39_32" fill="white">
+<path d="M652 31C652 77.9442 610.81 116 560 116C509.19 116 468 77.9442 468 31C468 -15.9442 509.19 -54 560 -54C610.81 -54 652 -15.9442 652 31Z"/>
+</mask>
+<ellipse cx="560" cy="31" rx="92" ry="85" stroke-width="2" stroke="white" mask="url(#stroke4_39_32)"/>
+<ellipse cx="1325" cy="483" rx="92" ry="85" fill="#FE72A0" fill-opacity="0.36"/>
+<mask id="stroke5_39_32" fill="white">
+<path d="M1417 483C1417 529.944 1375.81 568 1325 568C1274.19 568 1233 529.944 1233 483C1233 436.056 1274.19 398 1325 398C1375.81 398 1417 436.056 1417 483Z"/>
+</mask>
+<ellipse cx="1325" cy="483" rx="92" ry="85" stroke-width="2" stroke="white" mask="url(#stroke5_39_32)"/>
+</g>
+<defs>
+<clipPath id="clip0_39_32">
+<rect width="1442" height="701" fill="white"/>
+</clipPath>
+</defs>
+</svg>
