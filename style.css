@@ -362,4 +362,131 @@ body {
   margin: 0;
 }
 
+.quiz {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #A8C5A0;
+  background-image: url('../images/circles.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  box-sizing: border-box;
+}
+.quiz__container {
+  width: 100%;
+  max-width: 1442px;
+  min-height: 701px;
+  margin: 0 auto;
+  padding: 46px 96px 40px;
+  box-sizing: border-box;
+  text-align: center;
+  position: relative;
+}
+.quiz__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  position: absolute;
+  top: 46px;
+  left: 170px;
+}
+.quiz__badge-icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+.quiz__badge-text {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.7px;
+  color: #3D2C2E;
+}
+.quiz__eyebrow {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0.32px;
+  color: #5F4C34;
+  margin: 50px 0 17px;
+}
+.quiz__title {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+  color: #3D2C2E;
+  margin: 0 0 31px;
+}
+.quiz__subtitle {
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: #5F4C34;
+  margin: 0 auto 48px;
+  max-width: 1250px;
+}
+.quiz__options {
+  max-width: 1120px;
+  margin: 60px auto 56px;
+}
+.quiz__options-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.quiz__controls {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 1120px;
+  margin: 100px auto 0;
+}
+.quiz__dots {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.quiz__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #DDD8D3;
+}
+.quiz__dot--active {
+  background-color: #3D2C2E;
+}
+.quiz__arrows {
+  position: absolute;
+  right: -56px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  gap: 20px;
+}
+.quiz__arrow {
+  width: 54px;
+  height: 49px;
+  border: none;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background-color: #3D2C2E;
+}
+.quiz__arrow--left {
+  background-color: rgba(61, 44, 46, 0.5);
+}
+.quiz__arrow img {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
 
