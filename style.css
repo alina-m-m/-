@@ -2,6 +2,13 @@
 @import "./media.css";
 @font-face {
   font-family: "JosefinSans";
+  src: url("../fonts/JosefinSans-ExtraLight.ttf");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JosefinSans";
   src: url("../fonts/JosefinSans-Regular.ttf");
   font-weight: 400;
   font-style: normal;
@@ -718,4 +725,309 @@ body {
 .pet__actions .pet__btn:last-child .pet__btn-icon {
   width: 24px;
   height:20px;
+}
+.breeds {
+  width: 100%;
+  background-color: #FFF1F7;
+  padding: 55px 0 97px; 
+  box-sizing: border-box;
+}
+
+.breeds__container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 96px;
+  left: -50px;
+  box-sizing: border-box;
+  position: relative;
+  text-align: center;
+}
+
+.breeds__see-all {
+  position: absolute;
+  top: -25px;
+  right: -20px;
+  font-family: 'JosefinSans', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #3D2C2E;
+  text-decoration: none;
+}
+
+.breeds__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 48px;
+}
+.breeds__paw {
+  width: 183px;
+  height: 163px;
+  display: block;
+  object-fit: contain;
+   left: -10px;
+  top: -15px; 
+}
+
+
+.breeds__title-wrap {
+  text-align: left;
+  max-width: 900px;
+}
+
+.breeds__title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'JosefinSans', sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.7px;
+  color: #3D2C2E;
+  margin: 0 0 41px;
+}
+
+.breeds__title-icon {
+  width: 30px;
+  height: 30px;
+  display: block;
+  position: relative;
+  top: 10px; 
+}
+
+.breeds__subtitle {
+  font-family: 'JosefinSans', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: #796B68;
+  margin: 0;
+}
+
+.breeds__cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1332px;
+  margin: 0 auto 113px;
+}
+
+.breed-card {
+  width: 428px;
+  text-align: center;
+  position: relative;
+}
+
+.breed-card__quote-wrap {
+  position: relative;
+  padding-left: 75px;
+  text-align: left;
+  margin-bottom: -15px;
+  min-height: 85px;
+}
+
+.breed-card__avatar {
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 75.09px;
+  height: 75.27px;
+  border-radius: 50%;
+  background-color: #A8C5A0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.breed-card__avatar-icon {
+  width: 40px;
+  height: 40px;
+  display: block;
+}
+
+.breed-card__quote {
+  position: relative;
+  margin: 0;
+  padding-left: 16px;
+   max-width: 330px;
+  font-family: 'JosefinSans', sans-serif;
+  font-size: 15px;
+  font-weight: 200;
+  line-height: 1.1;
+  color: #3D2C2E;
+}
+
+.breed-card__quote-mark {
+  position: absolute;
+  left: 0;
+  top: 0px;
+  width: 11.47px;
+  height: 8.94px;
+  display: block;
+  object-fit: contain;
+}
+
+.breed-card__photo-frame {
+  background-color: #E0E0E0;
+  width: 428px;
+  height: 350px;
+  padding: 51px 26px 32px 25px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.breed-card__photo {
+  display: block;
+  object-fit: cover;
+  margin: 0 auto;
+}
+
+.breed-card:nth-child(1) .breed-card__photo {
+  width: 377px;
+  height: 234px;
+}
+
+.breed-card:nth-child(2) .breed-card__photo {
+  width: 320px;
+  height: 257px;
+}
+
+.breed-card:nth-child(3) .breed-card__photo {
+  width: 363px;
+  height: 259px;
+}
+
+.breed-card__name {
+  font-family: 'JosefinSans', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -1px;
+  color: #76595C;
+  margin: 32px 0 0;
+  width: 244px;
+   text-align: center;
+}
+
+.breed-card:nth-child(1) .breed-card__name {
+  margin-top: 32px;
+}
+
+.breed-card:nth-child(2) .breed-card__name {
+  margin-top: 9px;
+}
+
+.breed-card:nth-child(3) .breed-card__name {
+  margin-top: 7px;
+}
+.breeds__pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 6px;
+  position: relative;
+  left: 50px;
+}
+
+.breeds__dot {
+  width: 16px;
+  height: 6px;
+  border-radius: 3px;
+  background-color: #DDD8D3;
+}
+
+.breeds__dot--active {
+  width: 40px;
+  background-color: #76595C;
+}
+.newsletter {
+  position: relative;
+  width: 100%;
+  min-height: 263px;
+  background-color: #A8C5A0;
+  overflow: hidden; 
+  box-sizing: border-box;
+  padding: 118px 0 40px;
+}
+
+.newsletter__bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.newsletter__container {
+  position: relative;
+  z-index: 1;
+  max-width: 1463px;
+  margin: 0 auto;
+  padding: 0 181px;
+  box-sizing: border-box;
+}
+
+.newsletter__title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'JosefinSans', sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1;
+  color: #76595C;
+  margin: 0 0 40px;
+}
+
+.newsletter__icon {
+  width: 32px;
+  height: 32px;
+  display: block;
+}
+
+.newsletter__form {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 480.97px;
+  margin-left: auto;
+  border-bottom: 1px solid #FFFFFF;
+  padding-bottom: 8px;
+}
+
+.newsletter__input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-family: 'JosefinSans', sans-serif;
+  font-size: 20px;
+  color: #FFFFFF;
+}
+
+.newsletter__input::placeholder {
+  color: #FFFFFF;
+  opacity: 1;
+}
+
+.newsletter__submit {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.newsletter__arrow {
+  width: 31px;
+  height: 20px;
+  display: block;
 }
