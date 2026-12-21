@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>PetPickly</title>
     <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/media.css" />
   </head>
   <body>
     <div class="root">
@@ -208,6 +209,86 @@
                 </button>
               </div>
             </div>
+          </div>
+        </section>
+        <section class="breeds">
+          <div class="breeds__container">
+            <a href="#" class="breeds__see-all">Смотреть все</a>
+
+            <div class="breeds__header">
+              <img src="images/paw.svg" alt="" class="breeds__paw" />
+              <div class="breeds__title-wrap">
+                <h2 class="breeds__title">
+                  Популярные породы
+                  <img src="images/star.svg" alt="" class="breeds__title-icon" />
+                </h2>
+                <p class="breeds__subtitle">Разные характеры. Так много способов найти своего друга.</p>
+              </div>
+            </div>
+            <div class="breeds__cards">
+              <article class="breed-card">
+                <div class="breed-card__quote-wrap">
+                  <img src="images/Vector-cat.svg" alt="" class="breed-card__avatar" />
+                  <blockquote class="breed-card__quote">
+                    <img src="images/quotes.svg" alt="" class="breed-card__quote-mark" />
+                    Верные и преданные сиамки обожают своих хозяев, часто следуют за ними по пятам и разговаривают, используя целую палитру различных звуков.
+                  </blockquote>
+                </div>
+                <div class="breed-card__photo-frame">
+                  <img src="images/siamskay-koshka-blue-point 1.png" alt="Сиамская кошка" class="breed-card__photo" />
+                  <h3 class="breed-card__name">Сиамская кошка</h3>
+                </div>
+              </article>
+              <article class="breed-card">
+                <div class="breed-card__quote-wrap">
+                  <img src="images/Vector-dog.svg" alt="" class="breed-card__avatar" />
+                  <blockquote class="breed-card__quote">
+                    <img src="images/quotes.svg" alt="" class="breed-card__quote-mark" />
+                    Обладают очень оригинальной, изящной и утонченной внешностью, которая всегда привлекает внимание многих любителей собак.
+                  </blockquote>
+                </div>
+                <div class="breed-card__photo-frame">
+                  <img src="images/papillon.png" alt="Папильон" class="breed-card__photo" />
+                  <h3 class="breed-card__name">Папильон</h3>
+                </div>
+              </article>
+
+              <article class="breed-card">
+                <div class="breed-card__quote-wrap">
+                  <img src="images/Vector-dog.svg" alt="" class="breed-card__avatar" />
+                  <blockquote class="breed-card__quote">
+                    <img src="images/quotes.svg" alt="" class="breed-card__quote-mark" />
+                    Собаки заряжают своим оптимизмом и жизнерадостностью всех вокруг себя, становятся настоящими членами семьи, прекрасно ладят с маленькими детьми.
+                  </blockquote>
+                </div>
+                <div class="breed-card__photo-frame">
+                  <img src="images/Spitz.png" alt="Японский шпиц" class="breed-card__photo" />
+                  <h3 class="breed-card__name">Японский шпиц</h3>
+                </div>
+              </article>
+            </div>
+            <div class="breeds__pagination">
+              <span class="breeds__dot breeds__dot--active"></span>
+              <span class="breeds__dot"></span>
+              <span class="breeds__dot"></span>
+            </div>
+          </div>
+        </section>
+
+        <section class="newsletter">
+          <img src="images/Group3.png" alt="" class="newsletter__bg" />
+          <div class="newsletter__container">
+            <h2 class="newsletter__title">
+              Подпишись и получай новости о питомцах
+              <img src="images/Pixel1.svg" alt="" class="newsletter__icon" />
+            </h2>
+
+            <form class="newsletter__form">
+              <input type="email" class="newsletter__input" placeholder="Mail" aria-label="Email" />
+              <button type="submit" class="newsletter__submit" aria-label="Подписаться">
+                <img src="images/Arrow4.svg" alt="" class="newsletter__arrow" />
+              </button>
+            </form>
           </div>
         </section>
       </main>
